@@ -1,0 +1,19 @@
+# 后端依赖（无需上传）
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# 本地预约数据（避免覆盖他人数据）
+backend/venue-data.json
+
+# 系统/IDE缓存文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 环境变量（如有）
+.env
+.env.local
